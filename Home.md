@@ -73,7 +73,6 @@ Find below the list of community-known pools:
 | Author | Dev fee | Pool | Port |
 | --- | --- | --- | --- |
 | myf | - | gpool.myfloki.com | 5055 |
-| 21chain | - | solo.21chain.net | 5055 |
 
 You’re encouraged to create your own pool, set a developer fee if desired, and share it with the Flokicoin community in **#Mining** channel on [Discord](https://flokicoin.org/discord).
 
