@@ -21,11 +21,6 @@ You can choose to mine solo or through pools depending on your goals:
 - **Solo Mining** – Direct block rewards
 - **Phishing Pool (PPLNS)** – Pay-per-last-n-shares model for fairer distribution
 
-##  Documentation Overview
-
-- [Gminer Setup](./Gminer.md)
-- [Fpool Configuration](./Fpool.md)
-
 ---
 
 Happy mining! ⚒️  
