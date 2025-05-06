@@ -17,4 +17,4 @@ You’ll find tools to create your configuration, example commands, and more det
 
 Join the Flokicoin community on Discord!  
 Get mining help and talk to other users in the **#mining** channel.  
-👉 [Join the Flokicoin Discord](https://flokicoin.org)
+👉 [Join the Flokicoin Discord](https://flokicoin.org/discord)
