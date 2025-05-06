@@ -5,10 +5,11 @@
 
 Standard **Stratum-compatible miners** may work with fpool. This includes popular tools such as:
 
-- **cpuminer**
-- **ccminer**
-- **CGMiner**
-- **BFGMiner**
+- **cpuminer** : https://github.com/pooler/cpuminer
+- **nevermore** : https://github.com/brian112358/nevermore-miner/releases
+- **ccminer** : https://github.com/tpruvot/ccminer
+- **CGMiner** : https://github.com/ckolivas/cgminer
+- **BFGMiner** : https://github.com/luke-jr/bfgminer
 
 You can try these miners based on your hardware and preferences. Check [fpool.net](https://fpool.net) for examples and configuration help.
 

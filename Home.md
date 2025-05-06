@@ -3,11 +3,11 @@ This guide serves as your starting point for understanding how to get set up and
 
 ### Supported Mining Tools
 
-- **Gminer** – GPU miner (via gRPC protocol maintained by [myfloki.com](https://myfloki.com))
-- **fminer** – Native CPU fpool miner
+- **gminer** – CPU miner (via gRPC protocol maintained by [myfloki.com](https://myfloki.com))
+- **fminer** – Native CPU Fpool miner
 - **cpuminer** – CPU miner (for lower-end systems or testing)
 - **ccminer** – GPU miner for NVIDIA-based systems
-- **BFGMiner** / **CGMiner** – ASIC-compatible miners with phishing pool support
+- **bfgminer** / **cgminer** – ASIC-compatible miners with phishing pool support
 
 ###  Mining Protocols
 
