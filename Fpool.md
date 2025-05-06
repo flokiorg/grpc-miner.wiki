@@ -1,6 +1,18 @@
 
 **Fpool** is a mining pool for Flokicoin that offers both solo and shared mining options.
 
+##  Compatible Miners
+
+Standard **Stratum-compatible miners** may work with fpool. This includes popular tools such as:
+
+- **cpuminer**
+- **ccminer**
+- **CGMiner**
+- **BFGMiner**
+
+You can try these miners based on your hardware and preferences. Check [fpool.net](https://fpool.net) for examples and configuration help.
+
+
 ## Fminer (fpool's Miner)
 
 Fpool provides its own miner called **Fminer**:
